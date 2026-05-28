@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InspireMe - Quote Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-quote-left"></i> InspireMe</h1>
+            <p>Your daily dose of motivation and wisdom</p>
+        </header>
+
+        <main>
+            <section class="quote-generator-section">
+                <div class="glass-card main-quote-card" id="quote-container">
+                    <div class="quote-content">
+                        <i class="fa-solid fa-quote-left quote-icon-large"></i>
+                        <p id="current-quote" class="quote-text">Click the button below to generate a spark of inspiration.</p>
+                        <p id="current-author" class="quote-author">- Wisdom Awaits</p>
+                    </div>
+                    <div class="loader" id="loader"></div>
+                </div>
+                
+                <button id="generate-btn" class="primary-btn">
+                    <span>Generate Quote</span>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </button>
+            </section>
+
+            <section class="history-section">
+                <div class="history-header">
+                    <h2><i class="fa-solid fa-clock-rotate-left"></i> Recent Discoveries</h2>
+                    <span class="badge" id="history-count">0</span>
+                </div>
+                
+                <div class="history-grid" id="history-container">
+                    <!-- History cards will be injected here -->
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Built with <i class="fa-solid fa-heart" style="color: #ff4757;"></i> for inspiration.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
